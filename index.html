@@ -3,11 +3,8 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
-		<link rel="stylesheet" type="text/css" href="css/banner.css"/>
 		<link rel="stylesheet" type="text/css" href="css/navbar.css"/>
 		<link rel="stylesheet" type="text/css" href="css/main.css"/>
-		<link rel="stylesheet" type="text/css" href="css/body_background.css"/>
-		<link rel="stylesheet" type="text/css" href="css/img_wrap_textbox.css"/>
 		<link rel="stylesheet" type="text/css" href="css/styles.css">
 		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 		<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
@@ -20,7 +17,7 @@
 	<body>
 		<!--Navigation bar-->
 		<header>
-			<div class="topnav">	
+			<div class="topnav">
 				<a class="nav-link" href="index.html">Home</a>
 				<a class="nav-link" href="resume_page.html">Resume</a>
 				<a class="nav-link" href="projects_page.html">Projects</a>
@@ -32,93 +29,77 @@
 		</header>
 		<div class="parallax">
 			<div class="content">
-					<div class="split-screen">
-						<div id="index-page-carousel"
-							onclick="changeBackground()"
-							class="left-side" 
-							style="	background-color: #f1efec;
+				<div class="split-screen">
+					<div id="index-page-carousel"
+						 onclick="changeBackground()"
+						 class="left-side"
+						 style="	background-color: #f1efec;
 									background: rgba(0, 0, 0, 0);
 									background-image: url(img/YuonGraduation.jpg);
 									background-size: contain;
 									background-repeat: no-repeat;
-									background-position: center;
+									background-position: top;
+									top: 1%;
 									cursor: pointer;
 									">
-									
-							<!-- Content for the left side -->
-							<!-- <div class="description" >
-								<h1 class="animated-text">Hey, I'm Yuon.</h1>
-							</div> -->
-						</div>
-						<div class="right-side"
-								style="background: rgba(0, 0, 0, 0);">
-							<div class="description" >
-								<h1 class="animated-text" 
-									style="font-size: 100px;
-											position: relative;">Hey, I'm Yuon.</h1>
-								<p>Programmer, Engineer, Gamer, and Nerd.</p>
-								<!-- look into how to add more some feed of updates maybe-->
-							</div>
+
+						<!-- Content for the left side -->
+						<!-- <div class="description" >
+						<h1 class="animated-text">Hey, I'm Yuon.</h1>
+					</div> -->
+					</div>
+					<div class="right-side"
+						 style="background: rgba(0, 0, 0, 0);">
+						<div class="description">
+							<h1 class="animated-text"
+								style="font-size: 100px;
+											position: relative;">
+								Hey, I'm Yuon.
+							</h1>
+							<p>Programmer, Engineer, Gamer, and Nerd.</p>
+							<!-- look into how to add more some feed of updates maybe-->
 						</div>
 					</div>
-				
-					<hr>
-					<div class="split-screen">
-						<div class="left-side"
-							style="background-color: #ecf0f1;
+				</div>
+				<hr>
+				<div class="split-screen">
+					<div class="left-side"
+						 style="background-color: #ecf0f1;
 									background: rgba(0, 0, 0, 0);">
-							<div class="description" style="margin-top: -150px;" >
-								<h1>About</h1>
-								<p id="elementId" style="height: 80%; overflow: auto;">
-									Hi, Im Yuon. Im a software and infrastructure engineer from New York. I started programming in 2011 at Wesleyan University where I studied computer science and math. While in college I worked in IT and a start-up (Wheeli) during the summers and graduated in 2015. I started at Cigna as a TECDP programmer and since have held various programming and infrastructure related jobs. In 2022 I earned my MCS at Syracuse Univeristy, and since I have continued to learn and polish my programming and infrastructure knowledge. In my free time Im an avid gamer, amateur game developer and 3D artist.
-									Check out my work on LinkedIn and GitHub!
-								</p>
-							</div>
+						<div class="description">
+							<h1>About</h1>
+							<p id="elementId" style="height: 80%; overflow: auto;">
+								Hi, Im Yuon. Im a software and infrastructure engineer from New York. I started programming in 2011 at Wesleyan University where I studied computer science and math. While in college I worked in IT and a start-up (Wheeli) during the summers and graduated in 2015. I started at Cigna as a TECDP programmer and since have held various programming and infrastructure related jobs. In 2022 I earned my MCS at Syracuse Univeristy, and since I have continued to learn and polish my programming and infrastructure knowledge. In my free time Im an avid gamer, amateur game developer and 3D artist.
+								Check out my work on LinkedIn and GitHub!
+							</p>
 						</div>
-						<div id="index-page-carousel-2" 
-							onclick="changeAboutBackground()"
-							class="right-side" 
-							style="background-color:  #ecf0f1;
+					</div>
+					<div id="index-page-carousel-2"
+						 onclick="changeAboutBackground()"
+						 class="right-side"
+						 style="background-color:  #ecf0f1;
 									background: rgba(0, 0, 0, 0);
 									background-image: url(img/shatterproof.jpg);
 									background-size: contain;
 									background-repeat: no-repeat;
-									background-position: center;
+									background-position: top;
+									top: 1%;
 									cursor: pointer;">
-						</div>
 					</div>
+				</div>
 			</div>
 		</div>
+		<footer class="footer" id="footer">
 
-		
-		<!-- <script>
-			var page=1;
-			window.onscroll = function(ev) {
-				if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight) {
-					ifrm = document.createElement("IFRAME"); 
-					ifrm.setAttribute("resume_page", page+".html"); 
-					ifrm.style.width = 100+"%"; 
-					ifrm.style.height = 800+"px"; 
-					document.body.appendChild(ifrm); 
-					page++
-				}
-			};
-		</script> -->
-		
-		<!-- <div id="footer">
-			<p>Footer</p>
-		</div> -->
-		<footer class="footer" id="footer" style="z-index: 1;">
-						
-			<p >YuonFlemming@gmail.com</p>
-			<!-- <div >
-				<span class="holder"></span>
-			</div> -->
-			<!-- <ul>
-				<li>
-					<a href="" target="_blank">Facebook</a></li><li><a href="" target="_blank">Twitter</a></li><li><a href="" target="_blank">Instagram</a></li><li><a href="" target="_blank">Youtube</a>
-				</li>
-			</ul>	 -->
+			<p>YuonFlemming@gmail.com</p>
+			 <div >
+			<span class="holder"></span>
+		</div> 
+			 <ul>
+			<li>
+				 <a href="" target="_blank">LinkedIn</a>
+			</li>
+		</ul>	 
 		</footer>
-	</body>
+	</body>		
 </html>
