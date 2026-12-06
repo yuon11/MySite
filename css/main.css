@@ -8,7 +8,7 @@
   .description {
     left: 50%;
     position: relative;
-    top: 15%;
+    top: 1%;
     transform: translate(-50%, 0%);
     text-align: center;
   }
@@ -36,10 +36,10 @@
   #rcorners1 {
     border-radius: 25px;
     background: #cbd3d0;
-    padding: 30px;
+/*    padding: 30px;*/
     /* width: 200px; */
     width: 70%;
-    height: 150px;
+/*    height: 150px;*/
   }
 
   .description #rcorners1 {
@@ -51,12 +51,11 @@
 
   #footer { 
     position: fixed; 
-    padding: 10px 10px 0px 10px; 
     bottom: 0; 
     width: 100%; 
     padding-top: 20px;
     /* Height of the footer*/  
-    height: 60px; 
+    height: auto; 
     color: aliceblue;
     background: rgb(51, 51, 51); 
 } 
